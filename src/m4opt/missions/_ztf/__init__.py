@@ -77,7 +77,7 @@ ztf = Mission(
     name="ztf",
     fov=_make_fov(),
     constraints=(
-        AirmassConstraint(2.5)
+        AirmassConstraint(3)
         & AtNightConstraint.twilight_astronomical()
         & MoonSeparationConstraint(25 * u.deg)
         &

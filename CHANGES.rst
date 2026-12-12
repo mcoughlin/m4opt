@@ -5,6 +5,8 @@ Changes
 2.12.1 (unreleased)
 ===================
 
+- Increase ZTF default airmass limit from 2.5 to 3.
+
 - Fix the ULTRASAT readout noise, which was set to the noise budget's
   variance (6 e-/pix) rather than its RMS.
 
